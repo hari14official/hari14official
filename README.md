@@ -153,11 +153,6 @@ Statistics
   </picture>
 </div>
 <br/>
-🎵 Playlist
-<div align="center">
-  <img src="./spotify.png" alt="Spotify Playlist" width="600" />
-</div>
-
 ❤️ Support Me
 <p align="center">
   <a href="https://www.buymeacoffee.com/hari14official">
